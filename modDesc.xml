@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
-<modDesc descVersion="114">
+<modDesc descVersion="117">
     <author>Achimobil</author>
     <contributor>HappyLooser</contributor>
-    <version>1.3.0.0</version>
+    <version>1.3.0.1</version>
 
     <title>
         <de>Produktionen Info Hud</de>
@@ -46,7 +46,7 @@ Bedienung mit der Maus
 - Linksklick auf Spalte 3 schaltet die Anzeige um
 
 Produktionsverbrauch im Menü
-Eine eigene Seite im Menü zeigt je Feldfrucht und Ware, welche Produktionen sie erzeugen und verbrauchen und wie viel davon behalten, verteilt oder verkauft wird. Die Zeiteinheit lässt sich zwischen Stunde, Tag, Monat und Jahr umschalten. Fehlt bei einer Feldfrucht etwas, steht dazu die Fläche, die man pro Jahr zusätzlich dafür braucht.
+Eine eigene Seite im Menü zeigt je Feldfrucht und Ware, welche Produktionen sie erzeugen und verbrauchen und wie viel davon behalten, verteilt oder verkauft wird. Die Zeiteinheit lässt sich zwischen Stunde, Tag, Monat und Jahr umschalten. Fehlt bei einer Feldfrucht etwas, steht dazu die Fläche, die man pro Jahr zusätzlich dafür braucht. Gerechnet wird mit dem Grundertrag der Feldfrucht, Bonus, Malus, Precision Farming und andere Mods, die den Ertrag verändern, können dabei nicht berücksichtigt werden.
 
 Einige Icons erscheinen erst, wenn du mit der Maus darüber fährst.
 
@@ -59,6 +59,7 @@ Das Verändern oder erneutes Hochladen, ob ganz oder in Teilen, ist nicht gestat
 
 Fehler und Anregungen gerne auf GitHub: https://github.com/Achimobil/FS25_ProductionInfoHud
 Changelog
+1.3.0.1 - Fehlermeldung behoben, wenn der Beitritt zu einem Mehrspielerspiel fehlschlägt
 1.3.0.0
 - Neue Seite im Menü: zeigt je Ware, was deine Produktionen erzeugen und verbrauchen und wie viel davon behalten, verteilt oder verkauft wird
 - Neuer Fracht-Filter: zeigt nur die Abladeorte, die zum aktuellen Fahrzeug und seiner Ladung passen
@@ -116,7 +117,7 @@ Mouse controls
 - Left-click on column 3 switches the display
 
 Production consumption in the menu
-A separate page in the menu shows for each crop and fill type which productions produce and consume it, and how much of it is kept, distributed or sold. The time unit can be switched between hour, day, month and year. If a crop falls short, the page also shows the additional area needed per year.
+A separate page in the menu shows for each crop and fill type which productions produce and consume it, and how much of it is kept, distributed or sold. The time unit can be switched between hour, day, month and year. If a crop falls short, the page also shows the additional area needed per year. It is calculated with the base yield of the crop, bonuses, penalties, Precision Farming and other mods that change the yield cannot be taken into account.
 
 Some icons only appear while you hover over them with the mouse.
 

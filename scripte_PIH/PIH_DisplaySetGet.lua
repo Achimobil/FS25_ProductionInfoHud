@@ -11,6 +11,18 @@ function PIH_DisplaySetGet:ProductionItems(sort)
     return ProductionInfoHud.CurrentProductionItems;
 end;
 
+---Skips the HUD system cleanup if the mission was left before its scripts were loaded
+---@param superFunc function original deleteMap
+function ProductionInfoHud.deleteHudSystemMap(self, superFunc)
+    if hlHudSystemXml == nil then
+        return;
+    end
+
+    superFunc(self);
+end
+
+hlHudSystem.deleteMap = Utils.overwrittenFunction(hlHudSystem.deleteMap, ProductionInfoHud.deleteHudSystemMap);
+
 function PIH_DisplaySetGet:loadBoxIcons(box)
     if box.overlays.icons == nil then box.overlays.icons = {byName={}};end;
 
